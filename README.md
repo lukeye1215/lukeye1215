@@ -7,8 +7,8 @@ LLM application engineer in Japan. I work on RAG, agents, evaluation and fine-tu
 **Industrial robotics manufacturer, Japan** (Apr 2023 – present)
 
 *AI team, Feb 2025 – present*
-- **Fine-tuning:** lead a project that adapts open-weight LLMs to a specialized domain, covering training data, SFT and
-  DPO, and automatic evaluation.
+- **Fine-tuning:** technical lead for a project that adapts open-weight LLMs to a specialized domain, covering training
+  data, SFT and DPO, and automatic evaluation.
 - **RAG assistant:** as a team member, wrote the concept design and worked on the backend and deployment on AWS and
   Alibaba Cloud.
 - **Evaluation and safety:** built a RAG evaluation pipeline with several automatic judges, traced failures to retrieval
