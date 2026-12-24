@@ -26,8 +26,8 @@ LLM application engineer in Japan. I work on RAG, agents, evaluation and fine-tu
 
 - [fcp-mcp-server #93](https://github.com/DareDev256/fcp-mcp-server/pull/93) (merged): fixed overlapping cuts when
   snapping a Final Cut Pro timeline to the beat.
-- [pypdf #4709](https://github.com/py-pdf/pypdf/pull/4709) (in review): list boxes show the display text instead of the
-  export value.
+- [pypdf #4709](https://github.com/py-pdf/pypdf/pull/4709) (in review): fixes a crash when filling list boxes whose options
+  have separate export and display values.
 
 ## Skills
 
