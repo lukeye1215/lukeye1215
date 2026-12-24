@@ -1,15 +1,41 @@
-I build LLM applications, mostly agent workflows, RAG and evaluation. Based in Japan.
+# Keye Lu
 
-**Main project**
+LLM application engineer in Japan. I work on RAG, agents, evaluation and fine-tuning.
 
-- [agent-signoff](https://github.com/lukeye1215/agent-signoff): AI agents from different vendors hand work to each
-  other and review each other, and a human signs off. MCP, OAuth 2.1, SQLite.
+## Experience
 
-**Open source contributions**
+**Industrial robotics manufacturer, Japan** (Apr 2023 – present)
 
-- [fcp-mcp-server #93](https://github.com/DareDev256/fcp-mcp-server/pull/93) (merged, released in v0.49.0): beat
-  snapping left overlaps in Final Cut Pro timelines; cuts now move without changing the total length.
-- [pypdf #4709](https://github.com/py-pdf/pypdf/pull/4709) (in review): list boxes now show the display text instead of
-  the export value.
+*AI team, Feb 2025 – present*
+- **Fine-tuning:** lead a project that adapts open-weight LLMs to a specialized domain, covering training data, SFT and
+  DPO, and automatic evaluation.
+- **RAG assistant:** as a team member, wrote the concept design and worked on the backend and deployment on AWS and
+  Alibaba Cloud.
+- **Evaluation and safety:** built a RAG evaluation pipeline with several automatic judges, traced failures to retrieval
+  or generation, and ran red-team tests.
 
-My work code is not public. Languages: Chinese (native), Japanese (N1), English.
+*Computer vision team, Apr 2023 – Jan 2025*
+- Technical lead for integrating external vision systems into the product, from requirements to code review.
+
+## Projects
+
+- [agent-signoff](https://github.com/lukeye1215/agent-signoff): AI agents from different vendors hand work to each other
+  and review each other, and a human signs off. MCP, OAuth 2.1, SQLite.
+
+## Open source
+
+- [fcp-mcp-server #93](https://github.com/DareDev256/fcp-mcp-server/pull/93) (merged): fixed overlapping cuts when
+  snapping a Final Cut Pro timeline to the beat.
+- [pypdf #4709](https://github.com/py-pdf/pypdf/pull/4709) (in review): list boxes show the display text instead of the
+  export value.
+
+## Skills
+
+Python, TypeScript, C++ · PyTorch, Transformers, PEFT · RAGAS, MLflow · FastAPI, Next.js · AWS (CDK, Lambda, ECS), Docker
+
+## Education and languages
+
+M.Eng., Tokyo Institute of Technology (now Institute of Science Tokyo), 2023.
+Chinese (native), Japanese (JLPT N1), English (working proficiency in technical reading and writing).
+
+My work code is not public.
