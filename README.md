@@ -1,12 +1,12 @@
 # Keye Lu
 
-LLM application engineer in Japan. I work on RAG, agents, evaluation and fine-tuning.
+Applied AI engineer in Japan. I work on RAG, agents, evaluation and fine-tuning.
 
 ## Experience
 
 **Industrial robotics manufacturer, Japan** (Apr 2023 – present)
 
-*AI team, Feb 2025 – present*
+*AI team, Apr 2025 – present*
 - **Fine-tuning:** technical lead for a project that adapts open-weight LLMs to a specialized domain, covering training
   data, SFT and DPO, and automatic evaluation.
 - **RAG assistant:** as a team member, wrote the concept design and worked on the backend and deployment on AWS and
@@ -14,7 +14,7 @@ LLM application engineer in Japan. I work on RAG, agents, evaluation and fine-tu
 - **Evaluation and safety:** built a RAG evaluation pipeline with several automatic judges, traced failures to retrieval
   or generation, and ran red-team tests.
 
-*Computer vision team, Apr 2023 – Jan 2025*
+*Computer vision team, Apr 2023 – Mar 2025*
 - Technical lead for integrating external vision systems into the product, from requirements to code review.
 
 ## Projects
