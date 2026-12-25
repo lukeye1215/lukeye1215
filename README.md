@@ -20,7 +20,7 @@ Applied AI engineer in Japan. I work on RAG, agents, evaluation and fine-tuning.
 ## Projects
 
 - [agent-signoff](https://github.com/lukeye1215/agent-signoff): AI agents from different vendors hand work to each other
-  and review each other, and a human signs off. MCP, OAuth 2.1, SQLite.
+  and review each other. A task can require human approval. MCP, OAuth 2.1, SQLite.
 
 ## Open source
 
